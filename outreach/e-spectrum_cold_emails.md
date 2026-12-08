@@ -41,7 +41,7 @@ Hi Jeffrey,
 
 A quick follow-up with something you can use whether or not we talk:
 
-1. **MDA SHIELD**: thousands of firms hold seats, and only those who shape orders early win them. Your lab test and instrumentation background is a fit for test and sensor work.
+1. **MDA SHIELD**: over 1,000 firms hold seats, and only those who shape orders early win them. Your lab test and instrumentation background is a fit for test and sensor work.
 2. **ATSA-I (Robins AFB)**: a 10-year vehicle for sustaining automatic test equipment. Legacy test station work suits a firm that has run a missile test lab since 2019.
 3. **LRSO**: the ALCM's replacement. Sustainment and test-support work usually flows to small businesses as subcontracts under the prime.
 
