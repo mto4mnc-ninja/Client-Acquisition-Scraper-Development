@@ -1,0 +1,1223 @@
+{
+ "CHEMTEX ENVIRONMENTAL LABORATORY, INC.": {
+  "first": "2008",
+  "total": 13.5,
+  "naics": [
+   [
+    "541380",
+    "Testing Laboratories and Services",
+    13.5
+   ],
+   [
+    "561210",
+    "Facilities Support Services",
+    0.0
+   ]
+  ],
+  "agencies": [
+   [
+    "Environmental Protection Agency",
+    13.5
+   ],
+   [
+    "Department of Agriculture",
+    0.0
+   ],
+   [
+    "Department of Defense",
+    0.0
+   ]
+  ],
+  "city": "PORT ARTHUR",
+  "parent": "CHEMTEX ENVIRONMENTAL LABORATORY, INC.",
+  "btypes": [
+   "category_business",
+   "community_development_corporations",
+   "corporate_entity_not_tax_exempt",
+   "minority_owned_business",
+   "nonprofit",
+   "small_business",
+   "special_designations",
+   "subcontinent_asian_indian_american_owned_business",
+   "us_owned_business"
+  ]
+ },
+ "OCTANE TWO LLC": {
+  "first": "2023",
+  "total": 9.2,
+  "naics": [
+   [
+    "541990",
+    "All Other Professional, Scientific, and Technical Services",
+    9.2
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    9.2
+   ]
+  ],
+  "city": "FORT WORTH",
+  "parent": "OCTANE TWO LLC",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "limited_liability_corporation",
+   "minority_owned_business",
+   "native_hawaiian_organization_owned_firm",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business"
+  ]
+ },
+ "GLACIER TECHNOLOGIES LLC": {
+  "first": "2008",
+  "total": 492.5,
+  "naics": [
+   [
+    "423430",
+    "Computer and Computer Peripheral Equipment and Software Merchant Wholesalers",
+    236.8
+   ],
+   [
+    "541519",
+    "Other Computer Related Services",
+    82.3
+   ],
+   [
+    "541330",
+    "Engineering Services",
+    58.9
+   ],
+   [
+    "541990",
+    "All Other Professional, Scientific, and Technical Services",
+    29.5
+   ],
+   [
+    "561210",
+    "Facilities Support Services",
+    26.5
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Agriculture",
+    349.3
+   ],
+   [
+    "Department of Defense",
+    122.3
+   ],
+   [
+    "Small Business Administration",
+    16.4
+   ],
+   [
+    "Department of Energy",
+    2.4
+   ],
+   [
+    "Department of Health and Human Services",
+    2.2
+   ]
+  ],
+  "city": "EL PASO",
+  "parent": "BRISTOL BAY NATIVE CORPORATION",
+  "btypes": [
+   "alaskan_native_corporation_owned_firm",
+   "american_indian_owned_business",
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "minority_owned_business",
+   "native_american_owned_business",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business"
+  ]
+ },
+ "HURRICANE CONSULTING, INC.": {
+  "first": "2008",
+  "total": 140.2,
+  "naics": [
+   [
+    "541614",
+    "Process, Physical Distribution, and Logistics Consulting Services",
+    44.3
+   ],
+   [
+    "561210",
+    "Facilities Support Services",
+    41.2
+   ],
+   [
+    "493110",
+    "General Warehousing and Storage",
+    28.3
+   ],
+   [
+    "541611",
+    "Administrative Management and General Management Consulting Services",
+    18.9
+   ],
+   [
+    "541330",
+    "Engineering Services",
+    5.2
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    93.8
+   ],
+   [
+    "General Services Administration",
+    21.0
+   ],
+   [
+    "Department of Veterans Affairs",
+    18.7
+   ],
+   [
+    "Environmental Protection Agency",
+    4.6
+   ],
+   [
+    "Department of Homeland Security",
+    2.1
+   ]
+  ],
+  "city": "TAMPA",
+  "parent": "HURRICANE CONSULTING, INC.",
+  "btypes": [
+   "asian_pacific_american_owned_business",
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "minority_owned_business",
+   "other_than_small_business",
+   "self_certified_small_disadvanted_business",
+   "service_disabled_veteran_owned_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business",
+   "veteran_owned_business"
+  ]
+ },
+ "LONE STAR AEROSPACE, INC.": {
+  "first": "2010",
+  "total": 117.9,
+  "naics": [
+   [
+    "541330",
+    "Engineering Services",
+    100.7
+   ],
+   [
+    "541511",
+    "Custom Computer Programming Services",
+    16.8
+   ],
+   [
+    "511210",
+    "Software Publishers",
+    0.1
+   ],
+   [
+    "541611",
+    "Administrative Management and General Management Consulting Services",
+    0.1
+   ],
+   [
+    "611512",
+    "Flight Training",
+    0.1
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    117.9
+   ],
+   [
+    "General Services Administration",
+    0.0
+   ]
+  ],
+  "city": "ADDISON",
+  "parent": "LONE STAR AEROSPACE, INC.",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "other_than_small_business",
+   "special_designations",
+   "us_owned_business"
+  ]
+ },
+ "AZURA CONSULTING LLC": {
+  "first": "2015",
+  "total": 62.2,
+  "naics": [
+   [
+    "541990",
+    "All Other Professional, Scientific, and Technical Services",
+    59.0
+   ],
+   [
+    "541690",
+    "Other Scientific and Technical Consulting Services",
+    2.9
+   ],
+   [
+    "541715",
+    "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",
+    0.2
+   ],
+   [
+    "541940",
+    "Veterinary Services",
+    0.1
+   ],
+   [
+    "541620",
+    "Environmental Consulting Services",
+    0.0
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Commerce",
+    62.0
+   ],
+   [
+    "Department of Defense",
+    0.2
+   ]
+  ],
+  "city": "GARLAND",
+  "parent": "AZURA CONSULTING LLC",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "dot_certified_disadvantaged_business_enterprise",
+   "economically_disadvantaged_women_owned_small_business",
+   "limited_liability_corporation",
+   "small_business",
+   "special_designations",
+   "us_owned_business",
+   "woman_owned_business",
+   "women_owned_small_business"
+  ]
+ },
+ "EAGLE GLOBAL SCIENTIFIC, LLC": {
+  "first": "2017",
+  "total": 183.0,
+  "naics": [
+   [
+    "541990",
+    "All Other Professional, Scientific, and Technical Services",
+    59.5
+   ],
+   [
+    "541690",
+    "Other Scientific and Technical Consulting Services",
+    57.8
+   ],
+   [
+    "621111",
+    "Offices of Physicians (except Mental Health Specialists)",
+    17.8
+   ],
+   [
+    "541715",
+    "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",
+    15.9
+   ],
+   [
+    "541611",
+    "Administrative Management and General Management Consulting Services",
+    9.6
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Health and Human Services",
+    134.9
+   ],
+   [
+    "Department of Defense",
+    39.3
+   ],
+   [
+    "General Services Administration",
+    8.8
+   ],
+   [
+    "Department of Transportation",
+    0.0
+   ]
+  ],
+  "city": "SAN ANTONIO",
+  "parent": "EAGLE GLOBAL SCIENTIFIC, LLC",
+  "btypes": [
+   "alaskan_native_corporation_owned_firm",
+   "american_indian_owned_business",
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "limited_liability_corporation",
+   "minority_owned_business",
+   "native_american_owned_business",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business"
+  ]
+ },
+ "DILIGENT CONSULTING, INC.": {
+  "first": "2008",
+  "total": 237.7,
+  "naics": [
+   [
+    "541511",
+    "Custom Computer Programming Services",
+    146.7
+   ],
+   [
+    "541519",
+    "Other Computer Related Services",
+    38.5
+   ],
+   [
+    "541512",
+    "Computer Systems Design Services",
+    29.5
+   ],
+   [
+    "541513",
+    "Computer Facilities Management Services",
+    22.7
+   ],
+   [
+    "541330",
+    "Engineering Services",
+    0.0
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    214.5
+   ],
+   [
+    "Department of Transportation",
+    22.7
+   ],
+   [
+    "Department of Justice",
+    0.2
+   ],
+   [
+    "National Science Foundation",
+    0.1
+   ],
+   [
+    "Department of Agriculture",
+    0.1
+   ]
+  ],
+  "city": "SAN ANTONIO",
+  "parent": "DILIGENT CONSULTING, INC.",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "service_disabled_veteran_owned_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business",
+   "veteran_owned_business"
+  ]
+ },
+ "ADVIZE HEALTH LLC": {
+  "first": "2022",
+  "total": 17.8,
+  "naics": [
+   [
+    "561450",
+    "Credit Bureaus",
+    17.6
+   ],
+   [
+    "541199",
+    "All Other Legal Services",
+    0.1
+   ],
+   [
+    "541990",
+    "All Other Professional, Scientific, and Technical Services",
+    0.1
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Health and Human Services",
+    17.6
+   ],
+   [
+    "Department of Justice",
+    0.1
+   ],
+   [
+    "General Services Administration",
+    0.0
+   ]
+  ],
+  "city": "WINTER PARK",
+  "parent": "ADVIZE HEALTH LLC",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "historically_underutilized_business_firm",
+   "limited_liability_corporation",
+   "small_business",
+   "special_designations",
+   "us_owned_business",
+   "woman_owned_business",
+   "women_owned_small_business"
+  ]
+ },
+ "DYNAMIC INTEGRATED SERVICES, LLC": {
+  "first": "2016",
+  "total": 70.0,
+  "naics": [
+   [
+    "541611",
+    "Administrative Management and General Management Consulting Services",
+    51.3
+   ],
+   [
+    "541810",
+    "Advertising Agencies",
+    4.9
+   ],
+   [
+    "561499",
+    "All Other Business Support Services",
+    4.2
+   ],
+   [
+    "541511",
+    "Custom Computer Programming Services",
+    3.2
+   ],
+   [
+    "541613",
+    "Marketing Consulting Services",
+    2.2
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Veterans Affairs",
+    67.1
+   ],
+   [
+    "Small Business Administration",
+    1.2
+   ],
+   [
+    "Department of Energy",
+    0.8
+   ],
+   [
+    "Department of Defense",
+    0.4
+   ],
+   [
+    "Department of Labor",
+    0.3
+   ]
+  ],
+  "city": "PENSACOLA",
+  "parent": "DYNAMIC INTEGRATED SERVICES, LLC",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "limited_liability_corporation",
+   "self_certified_small_disadvanted_business",
+   "service_disabled_veteran_owned_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business",
+   "veteran_owned_business"
+  ]
+ },
+ "STRATEGYGEN CO": {
+  "first": "2015",
+  "total": 38.1,
+  "naics": [
+   [
+    "541611",
+    "Administrative Management and General Management Consulting Services",
+    36.2
+   ],
+   [
+    "541910",
+    "Marketing Research and Public Opinion Polling",
+    1.9
+   ],
+   [
+    "541612",
+    "Human Resources Consulting Services",
+    0.0
+   ],
+   [
+    "541990",
+    "All Other Professional, Scientific, and Technical Services",
+    0.0
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Health and Human Services",
+    35.9
+   ],
+   [
+    "Department of Education",
+    1.1
+   ],
+   [
+    "Department of Housing and Urban Development",
+    0.5
+   ],
+   [
+    "Department of Defense",
+    0.5
+   ],
+   [
+    "General Services Administration",
+    0.0
+   ]
+  ],
+  "city": "JACKSONVILLE",
+  "parent": "STRATEGYGEN CO",
+  "btypes": [
+   "8a_program_participant",
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "dot_certified_disadvantaged_business_enterprise",
+   "economically_disadvantaged_women_owned_small_business",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business",
+   "woman_owned_business",
+   "women_owned_small_business"
+  ]
+ },
+ "HERITAGE SERVICES CORPORATION": {
+  "first": "2014",
+  "total": 118.6,
+  "naics": [
+   [
+    "611519",
+    "Other Technical and Trade Schools",
+    116.9
+   ],
+   [
+    "621310",
+    "Offices of Chiropractors",
+    0.8
+   ],
+   [
+    "622110",
+    "General Medical and Surgical Hospitals",
+    0.4
+   ],
+   [
+    "621399",
+    "Offices of All Other Miscellaneous Health Practitioners",
+    0.2
+   ],
+   [
+    "621999",
+    "All Other Miscellaneous Ambulatory Health Care Services",
+    0.2
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Labor",
+    116.9
+   ],
+   [
+    "Department of Defense",
+    1.7
+   ]
+  ],
+  "city": "ROCKLEDGE",
+  "parent": "HERITAGE SERVICES CORPORATION",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "historically_underutilized_business_firm",
+   "small_business",
+   "special_designations",
+   "us_owned_business"
+  ]
+ },
+ "BUSINESS ENABLED ACQUISITION AND TECHNOLOGY, INC.": {
+  "first": "2015",
+  "total": 137.3,
+  "naics": [
+   [
+    "541512",
+    "Computer Systems Design Services",
+    100.8
+   ],
+   [
+    "339114",
+    "Dental Equipment and Supplies Manufacturing",
+    9.0
+   ],
+   [
+    "621999",
+    "All Other Miscellaneous Ambulatory Health Care Services",
+    8.4
+   ],
+   [
+    "541513",
+    "Computer Facilities Management Services",
+    4.8
+   ],
+   [
+    "518210",
+    "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",
+    4.0
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    112.0
+   ],
+   [
+    "General Services Administration",
+    17.8
+   ],
+   [
+    "Department of Commerce",
+    7.4
+   ],
+   [
+    "Department of Homeland Security",
+    0.1
+   ],
+   [
+    "Small Business Administration",
+    0.0
+   ]
+  ],
+  "city": "SAN ANTONIO",
+  "parent": "BUSINESS ENABLED ACQUISITION AND TECHNOLOGY, INC.",
+  "btypes": [
+   "8a_program_participant",
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "hispanic_american_owned_business",
+   "minority_owned_business",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business"
+  ]
+ },
+ "NATIONAL SOURCING, INC.": {
+  "first": "2008",
+  "total": 184.4,
+  "naics": [
+   [
+    "524292",
+    "Pharmacy Benefit Management and Other Third Party Administration of Insurance and Pension Funds",
+    43.4
+   ],
+   [
+    "541330",
+    "Engineering Services",
+    34.4
+   ],
+   [
+    "541611",
+    "Administrative Management and General Management Consulting Services",
+    31.2
+   ],
+   [
+    "561422",
+    "Telemarketing Bureaus and Other Contact Centers",
+    24.8
+   ],
+   [
+    "561110",
+    "Office Administrative Services",
+    16.5
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    181.2
+   ],
+   [
+    "Department of Veterans Affairs",
+    2.5
+   ],
+   [
+    "Department of Labor",
+    0.7
+   ]
+  ],
+  "city": "TAMPA",
+  "parent": "NATIONAL SOURCING, INC.",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "hispanic_american_owned_business",
+   "minority_owned_business",
+   "service_disabled_veteran_owned_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business",
+   "veteran_owned_business"
+  ]
+ },
+ "STRATUS FEDERAL SOLUTIONS LLC": {
+  "first": "2017",
+  "total": 60.0,
+  "naics": [
+   [
+    "561110",
+    "Office Administrative Services",
+    32.2
+   ],
+   [
+    "621999",
+    "All Other Miscellaneous Ambulatory Health Care Services",
+    23.4
+   ],
+   [
+    "561611",
+    "Investigation and Personal Background Check Services",
+    4.4
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    60.0
+   ]
+  ],
+  "city": "HELOTES",
+  "parent": "STRATUS FEDERAL SOLUTIONS LLC",
+  "btypes": [
+   "asian_pacific_american_owned_business",
+   "category_business",
+   "limited_liability_corporation",
+   "minority_owned_business",
+   "partnership_or_limited_liability_partnership",
+   "small_business",
+   "special_designations",
+   "subcontinent_asian_indian_american_owned_business",
+   "us_owned_business"
+  ]
+ },
+ "JADE WOLF OPERATIONS, LLC": {
+  "first": "2021",
+  "total": 21.3,
+  "naics": [
+   [
+    "621111",
+    "Offices of Physicians (except Mental Health Specialists)",
+    21.3
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Veterans Affairs",
+    21.3
+   ]
+  ],
+  "city": "SAN ANTONIO",
+  "parent": "JADE WOLF OPERATIONS, LLC",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "dot_certified_disadvantaged_business_enterprise",
+   "hispanic_american_owned_business",
+   "minority_owned_business",
+   "self_certified_small_disadvanted_business",
+   "service_disabled_veteran_owned_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business",
+   "veteran_owned_business"
+  ]
+ },
+ "E-SPECTRUM TECHNOLOGIES, INC.": {
+  "first": "2008",
+  "total": 21.6,
+  "naics": [
+   [
+    "336413",
+    "Other Aircraft Parts and Auxiliary Equipment Manufacturing",
+    16.8
+   ],
+   [
+    "541330",
+    "Engineering Services",
+    1.5
+   ],
+   [
+    "541712",
+    "Research and Development in the Physical, Engineering, and Life Sciences (except Biotechnology)",
+    0.7
+   ],
+   [
+    "493190",
+    "Other Warehousing and Storage",
+    0.0
+   ],
+   [
+    "541715",
+    "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",
+    0.0
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    18.2
+   ],
+   [
+    "Department of Energy",
+    2.6
+   ],
+   [
+    "Department of Health and Human Services",
+    0.7
+   ],
+   [
+    "Department of Veterans Affairs",
+    0.0
+   ],
+   [
+    "General Services Administration",
+    0.0
+   ]
+  ],
+  "city": "SAN ANTONIO",
+  "parent": "E-SPECTRUM TECHNOLOGIES, INC.",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "hispanic_american_owned_business",
+   "minority_owned_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business"
+  ]
+ },
+ "TECHNOLOGY - MANAGEMENT & INNOVATIVE SOLUTIONS, LLC": {
+  "first": "2013",
+  "total": 33.1,
+  "naics": [
+   [
+    "541611",
+    "Administrative Management and General Management Consulting Services",
+    19.4
+   ],
+   [
+    "519190",
+    "All Other Information Services",
+    7.4
+   ],
+   [
+    "519130",
+    "Internet Publishing and Broadcasting and Web Search Portals",
+    2.7
+   ],
+   [
+    "519290",
+    "Web Search Portals and All Other Information Services",
+    2.0
+   ],
+   [
+    "611710",
+    "Educational Support Services",
+    1.3
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    12.9
+   ],
+   [
+    "Department of Homeland Security",
+    6.3
+   ],
+   [
+    "Department of Veterans Affairs",
+    4.2
+   ],
+   [
+    "Department of Housing and Urban Development",
+    3.9
+   ],
+   [
+    "Department of State",
+    3.7
+   ]
+  ],
+  "city": "TAMPA",
+  "parent": "TECHNOLOGY - MANAGEMENT & INNOVATIVE SOLUTIONS, LLC",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "service_disabled_veteran_owned_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business",
+   "veteran_owned_business"
+  ]
+ },
+ "THE VICTOR GROUP, INC.": {
+  "first": "2012",
+  "total": 155.7,
+  "naics": [
+   [
+    "561720",
+    "Janitorial Services",
+    155.7
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    152.8
+   ],
+   [
+    "Department of Health and Human Services",
+    2.6
+   ],
+   [
+    "General Services Administration",
+    0.3
+   ],
+   [
+    "Small Business Administration",
+    0.0
+   ]
+  ],
+  "city": "SAN ANTONIO",
+  "parent": "THE VICTOR GROUP, INC.",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "economically_disadvantaged_women_owned_small_business",
+   "hispanic_american_owned_business",
+   "minority_owned_business",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business",
+   "woman_owned_business",
+   "women_owned_small_business"
+  ]
+ },
+ "ADSYNC TECHNOLOGIES, INC.": {
+  "first": "2010",
+  "total": 156.2,
+  "naics": [
+   [
+    "541330",
+    "Engineering Services",
+    77.3
+   ],
+   [
+    "541512",
+    "Computer Systems Design Services",
+    56.6
+   ],
+   [
+    "561210",
+    "Facilities Support Services",
+    4.7
+   ],
+   [
+    "811219",
+    "Other Electronic and Precision Equipment Repair and Maintenance",
+    3.2
+   ],
+   [
+    "238220",
+    "Plumbing, Heating, and Air-Conditioning Contractors",
+    3.1
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    93.1
+   ],
+   [
+    "Department of Transportation",
+    62.0
+   ],
+   [
+    "Department of Homeland Security",
+    1.1
+   ],
+   [
+    "Department of Commerce",
+    0.0
+   ],
+   [
+    "General Services Administration",
+    0.0
+   ]
+  ],
+  "city": "PENSACOLA",
+  "parent": "ADSYNC TECHNOLOGIES INC",
+  "btypes": [
+   "asian_pacific_american_owned_business",
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "manufacturer_of_goods",
+   "minority_owned_business",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "subchapter_s_corporation",
+   "us_owned_business",
+   "woman_owned_business",
+   "women_owned_small_business"
+  ]
+ },
+ "UNITED MEDEVAC SOLUTIONS, INC.": {
+  "first": "2009",
+  "total": 120.4,
+  "naics": [
+   [
+    "621910",
+    "Ambulance Services",
+    111.3
+   ],
+   [
+    "621399",
+    "Offices of All Other Miscellaneous Health Practitioners",
+    8.9
+   ],
+   [
+    "621111",
+    "Offices of Physicians (except Mental Health Specialists)",
+    0.2
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Defense",
+    116.9
+   ],
+   [
+    "Department of Veterans Affairs",
+    3.5
+   ]
+  ],
+  "city": "GEORGETOWN",
+  "parent": "UNITED MEDEVAC SOLUTIONS, INC.",
+  "btypes": [
+   "8a_program_participant",
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "economically_disadvantaged_women_owned_small_business",
+   "minority_owned_business",
+   "other_minority_owned_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business",
+   "woman_owned_business",
+   "women_owned_small_business"
+  ]
+ },
+ "RADIANT CREATIVE GROUP, LLC": {
+  "first": "2010",
+  "total": 30.9,
+  "naics": [
+   [
+    "541512",
+    "Computer Systems Design Services",
+    11.0
+   ],
+   [
+    "541511",
+    "Custom Computer Programming Services",
+    9.4
+   ],
+   [
+    "541715",
+    "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",
+    0.3
+   ],
+   [
+    "541612",
+    "Human Resources Consulting Services",
+    0.0
+   ]
+  ],
+  "agencies": [
+   [
+    "Department of Health and Human Services",
+    24.5
+   ],
+   [
+    "Department of the Treasury",
+    3.7
+   ],
+   [
+    "Department of the Interior",
+    0.9
+   ],
+   [
+    "Consumer Financial Protection Bureau",
+    0.8
+   ],
+   [
+    "Department of Agriculture",
+    0.5
+   ]
+  ],
+  "city": "VIENNA",
+  "parent": "RADIANT CREATIVE GROUP, LLC",
+  "btypes": [
+   "category_business",
+   "corporate_entity_not_tax_exempt",
+   "economically_disadvantaged_women_owned_small_business",
+   "limited_liability_corporation",
+   "self_certified_small_disadvanted_business",
+   "small_business",
+   "special_designations",
+   "us_owned_business",
+   "woman_owned_business",
+   "women_owned_small_business"
+  ]
+ }
+}
